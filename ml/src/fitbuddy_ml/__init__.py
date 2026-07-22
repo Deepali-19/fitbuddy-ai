@@ -1,0 +1,1 @@
+"""FitBuddy AI model helpers."""
