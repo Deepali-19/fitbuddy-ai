@@ -5,7 +5,7 @@ FitBuddy AI is a smart fitness training project that combines a live workout web
 ## Live Web App
 
 - Live site: https://fitbuddy-ai-35982.web.app
-- GitHub repo: https://github.com/Deepali-19/fitbuddy-ai
+
 
 ## What This Project Does
 
